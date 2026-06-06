@@ -1,0 +1,27 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Local configuration & environment variables
+.env
+.env.local
+
+# Large dataset files
+data/shipping_data.csv
+
+# OS metadata
+.DS_Store
+Thumbs.db
